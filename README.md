@@ -2,7 +2,8 @@
 
 🎓 Étudiant BUT MMI
 🚀 En formation autodidacte — objectif : développeur dans le secteur spatial
-🐍 Python · 📐 Mathématiques · 🐧 Linux · 🔧 Git
+
+![](https://skillicons.dev/icons?i=python,git,github,linux)
 
 ---
 
