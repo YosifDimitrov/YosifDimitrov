@@ -1,16 +1,17 @@
-## Hi there 👋
+### Salut, je suis Yosif 👋
 
-<!--
-**YosifDimitrov/YosifDimitrov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant BUT MMI
+🚀 En formation autodidacte — objectif : développeur dans le secteur spatial
+🐍 Python · 📐 Mathématiques · 🐧 Linux · 🔧 Git
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Actuellement en apprentissage :**
+Python (Automate the Boring Stuff), algèbre, ligne de commande Linux, workflow Git.
+
+**Suivi complet de ma progression :**
+📁 [formation-dev-2026](https://github.com/YosifDimitrov/formation-dev-2026)
+
+---
+
+📍 France
